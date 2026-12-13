@@ -25,7 +25,7 @@ Evaluación fuera de muestra en 97 orígenes semanales (enero de 2025 a noviembr
 pip install pandas numpy matplotlib statsmodels scikit-learn holidays tensorflow
 ```
 
-1. Descomprimir `demanda_construccion_subactividad_horaria.zip` en la misma carpeta del cuaderno.
+1. Descomprimir `demanda_construccion_subactividad_horaria.zip` en la misma carpeta del pipeline.
 2. Ejecutar `pronostico_demanda_construccion_LSTM.ipynb`.
 
 El cuaderno genera las carpetas `figuras/` y `resultados/`.
